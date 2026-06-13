@@ -1,0 +1,9 @@
+model_name,cluster_count,silhouette_score,davies_bouldin_score,calinski_harabasz_score,selected
+kmeans,5,0.4493,1.2436,18098.31,True
+kmeans,6,0.4432,1.1437,17987.73,False
+kmeans,4,0.4422,1.3441,18806.89,False
+gaussian_mixture,4,0.4343,1.5966,16369.28,False
+kmeans,3,0.4319,1.7279,16801.27,False
+gaussian_mixture,3,0.4223,1.9456,14269.16,False
+gaussian_mixture,5,0.3596,1.7321,13817.47,False
+gaussian_mixture,6,0.359,1.9383,11363.67,False

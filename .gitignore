@@ -10,3 +10,4 @@ data/processed/
 reports/*.html
 mlruns/
 .DS_Store
+reports/*_preview.csv
