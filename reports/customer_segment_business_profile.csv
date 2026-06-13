@@ -1,0 +1,6 @@
+customer_segment,business_label,customer_count,customer_share_pct,avg_total_orders,repeat_purchase_rate,avg_total_spend,median_total_spend,avg_order_value,avg_recency_days,avg_customer_lifetime_days,avg_review_score,avg_bad_review_rate,avg_late_delivery_rate,avg_unique_categories,avg_payment_installments,top_product_category,top_payment_type,top_customer_state
+0,Mid-value occasional buyers,2588,2.693,1.06,0.058,370.9,279.57,352.679,283.043,1.452,3.394,0.307,0.047,1.002,3.964,furniture_decor,credit_card,SP
+1,Large satisfied one-time customer base,75374,78.436,1.01,0.01,126.405,99.235,125.31,287.16,0.183,4.583,0.0,0.028,1.0,2.727,health_beauty,credit_card,SP
+2,Repeat buyers with category depth,1883,1.959,2.182,1.0,305.344,234.76,140.125,247.462,127.31,4.177,0.125,0.051,1.95,3.384,bed_bath_table,credit_card,SP
+3,High-value one-time buyers,2849,2.965,1.014,0.014,1058.837,854.89,1045.235,290.333,0.252,4.067,0.147,0.073,1.002,6.548,watches_gifts,credit_card,SP
+4,High-friction unhappy customers,13402,13.946,1.012,0.012,143.991,109.175,142.543,296.985,0.192,1.192,0.936,0.282,1.0,2.949,bed_bath_table,credit_card,SP
