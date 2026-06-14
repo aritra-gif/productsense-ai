@@ -1,0 +1,72 @@
+[
+  {
+    "module": "Repeat Purchase Prediction",
+    "task_type": "Binary classification",
+    "selected_model": "logistic_regression",
+    "primary_metric": "PR-AUC",
+    "primary_metric_value": 0.06111450206576775,
+    "secondary_metric": "Lift@Top 5%",
+    "secondary_metric_value": 2.737896494156928,
+    "business_use_case": "Identify customers likely to return for retention campaigns."
+  },
+  {
+    "module": "Conditional Customer Value Regression",
+    "task_type": "Regression",
+    "selected_model": "pytorch_mlp_regressor",
+    "primary_metric": "MAE",
+    "primary_metric_value": 102.15844890596769,
+    "secondary_metric": "R2",
+    "secondary_metric_value": 0.1807346203600242,
+    "business_use_case": "Estimate future value among returning customers."
+  },
+  {
+    "module": "Bad Review Risk Prediction",
+    "task_type": "Binary classification",
+    "selected_model": "lightgbm",
+    "primary_metric": "PR-AUC",
+    "primary_metric_value": 0.5484277031697367,
+    "secondary_metric": "Lift@Top 10%",
+    "secondary_metric_value": 4.572092627635713,
+    "business_use_case": "Predict poor customer experience risk for proactive support."
+  },
+  {
+    "module": "Recommendation System",
+    "task_type": "Ranking / recommendation",
+    "selected_model": "category_aware_popularity",
+    "primary_metric": "Hit Rate@10",
+    "primary_metric_value": 0.5373134328358209,
+    "secondary_metric": "NDCG@10",
+    "secondary_metric_value": 0.26822201756898895,
+    "business_use_case": "Recommend relevant products for personalization and cross-sell."
+  },
+  {
+    "module": "Revenue Forecasting",
+    "task_type": "Time-series forecasting",
+    "selected_model": "naive_previous_week",
+    "primary_metric": "MAE",
+    "primary_metric_value": 44906.1875,
+    "secondary_metric": "R2",
+    "secondary_metric_value": 0.5122,
+    "business_use_case": "Forecast weekly revenue trends for planning and demand monitoring."
+  },
+  {
+    "module": "Bad Review SHAP Explainability",
+    "task_type": "Model explainability",
+    "selected_model": "lightgbm_bad_review_classifier",
+    "primary_metric": "Explained PR-AUC",
+    "primary_metric_value": 0.5484277031697367,
+    "secondary_metric": "Top SHAP Driver",
+    "secondary_metric_value": "delivery_delay_days",
+    "business_use_case": "Explain customer experience risk drivers in business-readable terms."
+  },
+  {
+    "module": "Customer Segmentation",
+    "task_type": "Unsupervised learning",
+    "selected_model": "kmeans",
+    "primary_metric": "Segments",
+    "primary_metric_value": 5.0,
+    "secondary_metric": "Customers Profiled",
+    "secondary_metric_value": 96096,
+    "business_use_case": "Group customers into actionable behavioral segments."
+  }
+]

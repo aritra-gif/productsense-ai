@@ -1,0 +1,8 @@
+module,task_type,selected_model,primary_metric,primary_metric_value,secondary_metric,secondary_metric_value,business_use_case
+Repeat Purchase Prediction,Binary classification,logistic_regression,PR-AUC,0.06111450206576775,Lift@Top 5%,2.737896494156928,Identify customers likely to return for retention campaigns.
+Conditional Customer Value Regression,Regression,pytorch_mlp_regressor,MAE,102.15844890596769,R2,0.1807346203600242,Estimate future value among returning customers.
+Bad Review Risk Prediction,Binary classification,lightgbm,PR-AUC,0.5484277031697367,Lift@Top 10%,4.572092627635713,Predict poor customer experience risk for proactive support.
+Recommendation System,Ranking / recommendation,category_aware_popularity,Hit Rate@10,0.5373134328358209,NDCG@10,0.26822201756898895,Recommend relevant products for personalization and cross-sell.
+Revenue Forecasting,Time-series forecasting,naive_previous_week,MAE,44906.1875,R2,0.5122,Forecast weekly revenue trends for planning and demand monitoring.
+Bad Review SHAP Explainability,Model explainability,lightgbm_bad_review_classifier,Explained PR-AUC,0.5484277031697367,Top SHAP Driver,delivery_delay_days,Explain customer experience risk drivers in business-readable terms.
+Customer Segmentation,Unsupervised learning,kmeans,Segments,5.0,Customers Profiled,96096,Group customers into actionable behavioral segments.
