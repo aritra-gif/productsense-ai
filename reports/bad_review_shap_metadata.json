@@ -1,0 +1,59 @@
+{
+  "explained_model": "lightgbm_bad_review_classifier",
+  "target": "bad_review",
+  "roc_auc": 0.7863647073202545,
+  "pr_auc": 0.5484277031697367,
+  "shap_sample_size": 3000,
+  "positive_class": "bad_review",
+  "excluded_leakage_columns": [
+    "review_score",
+    "min_review_score",
+    "review_count",
+    "has_review_comment",
+    "review_comment_length",
+    "has_review_data",
+    "bad_review"
+  ],
+  "top_10_shap_features": [
+    {
+      "feature": "delivery_delay_days",
+      "mean_abs_shap": 0.46250732886906915
+    },
+    {
+      "feature": "item_count",
+      "mean_abs_shap": 0.20429411853701815
+    },
+    {
+      "feature": "delivery_days",
+      "mean_abs_shap": 0.18457620230820013
+    },
+    {
+      "feature": "is_delivered",
+      "mean_abs_shap": 0.08114575382128335
+    },
+    {
+      "feature": "avg_freight_value",
+      "mean_abs_shap": 0.048041341939919054
+    },
+    {
+      "feature": "estimated_delivery_days",
+      "mean_abs_shap": 0.04563677380574041
+    },
+    {
+      "feature": "avg_product_weight_g",
+      "mean_abs_shap": 0.03433018957357949
+    },
+    {
+      "feature": "avg_item_price",
+      "mean_abs_shap": 0.03411668317727751
+    },
+    {
+      "feature": "total_item_price",
+      "mean_abs_shap": 0.03259926085574433
+    },
+    {
+      "feature": "total_freight_value",
+      "mean_abs_shap": 0.03152032103623239
+    }
+  ]
+}
