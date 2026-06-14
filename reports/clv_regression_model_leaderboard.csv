@@ -1,0 +1,6 @@
+model_name,mae,rmse,median_absolute_error,r2,selected
+pytorch_mlp_regressor,102.1584,203.4315,48.6935,0.1807,True
+random_forest_regressor,103.4706,213.0424,49.7009,0.1015,False
+xgboost_regressor,104.011,218.296,51.6368,0.0566,False
+ridge_regression,104.6893,203.8527,56.3121,0.1773,False
+lightgbm_regressor,105.916,222.048,52.7701,0.0239,False
