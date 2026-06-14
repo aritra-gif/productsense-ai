@@ -11,3 +11,4 @@ reports/*.html
 mlruns/
 .DS_Store
 reports/*_preview.csv
+reports/*_test_predictions.csv
