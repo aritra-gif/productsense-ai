@@ -1,0 +1,6 @@
+model_name,roc_auc,pr_auc,best_threshold,f1,precision,recall,top_10_percent_precision,recall_at_top_10_percent,lift_at_top_10_percent,selected
+lightgbm,0.7864,0.5484,0.6708,0.5477,0.6305,0.4841,0.6695,0.4571,4.5721,True
+xgboost,0.789,0.5462,0.6809,0.5446,0.6354,0.4765,0.6711,0.4581,4.5825,False
+random_forest,0.7861,0.5404,0.6724,0.5432,0.6709,0.4564,0.669,0.4567,4.5686,False
+pytorch_mlp,0.7877,0.5373,0.7577,0.5398,0.6399,0.4668,0.6614,0.4516,4.5167,False
+logistic_regression,0.7826,0.5094,0.7622,0.5392,0.6318,0.4702,0.6533,0.446,4.4613,False

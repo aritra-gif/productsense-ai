@@ -1,0 +1,67 @@
+{
+  "selected_model": "lightgbm",
+  "selection_metric": "pr_auc",
+  "roc_auc": 0.7863647073202545,
+  "pr_auc": 0.5484277031697367,
+  "best_threshold": 0.6707804034513849,
+  "f1": 0.547660990409082,
+  "precision": 0.6304641730509238,
+  "recall": 0.48408304498269894,
+  "top_10_percent_precision": 0.6695387734414597,
+  "recall_at_top_10_percent": 0.45709342560553634,
+  "lift_at_top_10_percent": 4.572092627635713,
+  "confusion_matrix": [
+    [
+      16025,
+      820
+    ],
+    [
+      1491,
+      1399
+    ]
+  ],
+  "numeric_features": [
+    "purchase_year",
+    "purchase_month",
+    "purchase_dayofweek",
+    "purchase_hour",
+    "delivery_days",
+    "estimated_delivery_days",
+    "delivery_delay_days",
+    "is_late_delivery",
+    "is_delivered",
+    "is_delivery_date_missing",
+    "item_count",
+    "unique_product_count",
+    "unique_seller_count",
+    "total_item_price",
+    "avg_item_price",
+    "total_freight_value",
+    "avg_freight_value",
+    "unique_category_count",
+    "avg_product_weight_g",
+    "avg_product_photos_qty",
+    "payment_count",
+    "total_payment_value",
+    "avg_payment_value",
+    "max_payment_installments",
+    "unique_payment_type_count",
+    "has_item_data",
+    "has_payment_data"
+  ],
+  "categorical_features": [
+    "order_status",
+    "customer_state",
+    "dominant_product_category",
+    "dominant_payment_type"
+  ],
+  "excluded_leakage_columns": [
+    "review_score",
+    "min_review_score",
+    "review_count",
+    "has_review_comment",
+    "review_comment_length",
+    "has_review_data",
+    "bad_review"
+  ]
+}
