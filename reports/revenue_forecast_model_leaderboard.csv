@@ -1,0 +1,8 @@
+model_name,mae,rmse,mape,r2,selected
+naive_previous_week,44906.1875,63393.447,430.0514,0.5122,True
+pytorch_mlp_regressor,53541.0028,75110.3093,5069.2249,0.3153,False
+xgboost_regressor,55373.5242,73873.3753,5410.4785,0.3377,False
+lightgbm_regressor,56123.2818,71023.1995,4681.1564,0.3878,False
+random_forest_regressor,56327.5821,75024.8712,5532.0061,0.3168,False
+moving_average_4_weeks,78305.8861,111992.6328,8268.6129,-0.5223,False
+ridge_regression,166599.3741,197314.6428,9983.1315,-3.7253,False
