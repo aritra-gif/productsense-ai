@@ -1,0 +1,13 @@
+{
+  "selected_model": "category_aware_popularity",
+  "selection_metric": "hit_rate_at_10",
+  "hit_rate_at_10": 0.5373134328358209,
+  "map_at_10": 0.18504353233830848,
+  "ndcg_at_10": 0.26822201756898895,
+  "evaluation_strategy": "leave_one_out_for_customers_with_at_least_two_filtered_products",
+  "top_n_products": 500,
+  "max_eval_customers": 2000,
+  "number_of_evaluation_customers": 536,
+  "number_of_train_interactions": 555,
+  "number_of_products": 190
+}
